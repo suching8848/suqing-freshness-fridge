@@ -1,5 +1,7 @@
 # SuQing's Freshness Fridge
 
+[简体中文](README.md) · [English](README.en.md)
+
 Supports LiveWire 2.2.0 circuit cuts and chunk aging replay with the existing sealed batch records.
 
 **0.2.0-rc.15** is a **B42.22.2 single-player sealed-batch candidate** for Project Zomboid. It supports Live Wire 2.1.8 and retains existing batch records, the fridge's Mod ID, building and movable item IDs, four-facing sprites, and capacity settings. The mod metadata covers B42.21 and B42.22.

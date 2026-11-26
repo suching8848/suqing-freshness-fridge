@@ -1,5 +1,7 @@
 # 蘇清的返鲜冰箱 | SuQing's Freshness Fridge
 
+[简体中文](README.md) · [English](README.en.md)
+
 适配 LiveWire 2.2.0 的设备分路断电与区块老化补算，沿用现有密封批次记录。
 
 **0.2.0-rc.15** 是 Project Zomboid **B42.22.2 单人密封批次候选**。本版适配 Live Wire 2.1.8，沿用现有批次记录、冰箱 Mod ID、建筑和搬运物品 ID、四向贴图及容量设置。模组元数据覆盖 B42.21 和 B42.22。
