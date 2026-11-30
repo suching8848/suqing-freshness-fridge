@@ -1,5 +1,11 @@
 # 0.2.0-rc.15 — 2026-11-20
 
+## 0.2.0-rc.18 · 2026-11-30
+
+支持 LiveWire 2.3.2 停电结算，与返鲜餐盒共用 Loot Tracker 2.0.1 封存锁。
+
+Supports LiveWire 2.3.2 outage accounting and shares the Loot Tracker 2.0.1 seal guard with the freshness lunchbox.
+
 适配 LiveWire 2.2.0 的设备分路断电与区块老化补算，沿用现有密封批次记录。
 
 Supports LiveWire 2.2.0 circuit cuts and chunk aging replay with the existing sealed batch records.

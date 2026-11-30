@@ -2,9 +2,13 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## 0.2.0-rc.18 · 2026-11-30
+
+Supports LiveWire 2.3.2 outage accounting and shares the Loot Tracker 2.0.1 seal guard with the freshness lunchbox. Offline checks cover Build 42.22.2 single-player. The new interactions await in-game confirmation.
+
 Supports LiveWire 2.2.0 circuit cuts and chunk aging replay with the existing sealed batch records.
 
-**0.2.0-rc.15** is a **B42.22.2 single-player sealed-batch candidate** for Project Zomboid. It supports Live Wire 2.1.8 and retains existing batch records, the fridge's Mod ID, building and movable item IDs, four-facing sprites, and capacity settings. The mod metadata covers B42.21 and B42.22.
+**0.2.0-rc.18** is a **B42.22.2 single-player sealed-batch candidate** for Project Zomboid. It supports Live Wire 2.3.2 and retains existing batch records, the fridge's Mod ID, building and movable item IDs, four-facing sprites, and capacity settings. The mod metadata covers B42.21 and B42.22.
 
 Supports Live Wire 2.1.3–2.1.6, 2.1.8, and 2.2.0 while retaining circuit handling, chunk aging replay and sealed-batch records. B42.22.2 single-player power integration passed offline validation.
 
