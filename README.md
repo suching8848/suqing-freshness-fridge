@@ -4,6 +4,8 @@
 
 ## 0.2.0-rc.18 · 2026-11-30
 
+已发布 0.2.0-rc.18。从 Steam 下载的 52 个文件均与发布包一致。[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3834692923) · [核验记录](publishing/verification-20261130.json)
+
 支持 LiveWire 2.3.2 停电结算，与返鲜餐盒共用 Loot Tracker 2.0.1 封存锁。 已完成 B42.22.2 单人离线检查，本轮交互待进档验收。
 
 适配 LiveWire 2.2.0 的设备分路断电与区块老化补算，沿用现有密封批次记录。

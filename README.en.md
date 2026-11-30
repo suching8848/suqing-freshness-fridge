@@ -4,6 +4,8 @@
 
 ## 0.2.0-rc.18 · 2026-11-30
 
+Public release 0.2.0-rc.18. All 52 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3834692923) · [Verification](publishing/verification-20261130.json)
+
 Supports LiveWire 2.3.2 outage accounting and shares the Loot Tracker 2.0.1 seal guard with the freshness lunchbox. Offline checks cover Build 42.22.2 single-player. The new interactions await in-game confirmation.
 
 Supports LiveWire 2.2.0 circuit cuts and chunk aging replay with the existing sealed batch records.

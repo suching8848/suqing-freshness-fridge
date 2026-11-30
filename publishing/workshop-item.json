@@ -13,12 +13,12 @@
   "upload_acknowledged": true,
   "native_readback_verified": true,
   "gameplay_acceptance_changed": false,
-  "recorded_at_bjt": "2026-11-18T02:56:56.296062+08:00",
+  "recorded_at_bjt": "2026-11-30T11:03:32+08:00",
   "identity_policy": "Reuse this item for later updates; never create another item merely because a new local candidate is prepared.",
   "uploaded": true,
   "uploaded_verified_private": false,
-  "verified_at_bjt": "2026-11-18T02:56:56.296062+08:00",
-  "verification_scope": "Native success plus exact text, metadata tree hash, content-byte total, tags and preview presence; not a remote per-file SHA download.",
+  "verified_at_bjt": "2026-11-30T11:03:32+08:00",
+  "verification_scope": "Uncached SteamUGC readback, public API and SHA-256 for every independently downloaded SteamCMD file.",
   "preparation_record_policy": "Current mutable item identity/status. Historical release snapshots remain unchanged. current_update_uploaded distinguishes the newly prepared update.",
   "previous_verified_upload": {
     "visibility": "private",
@@ -27,39 +27,44 @@
     "recorded_at_bjt": "2026-11-06T22:12:38.901484+08:00",
     "verification_scope": "Native uploaded title, description, metadata, content bytes, tags, preview, dependencies and visibility2 read back. Gameplay acceptance unchanged."
   },
-  "live_visibility_verified_at_bjt": "2026-11-18T02:56:56.296062+08:00",
-  "current_update_version": "0.2.0-rc.12",
+  "live_visibility_verified_at_bjt": "2026-11-30T11:03:32+08:00",
+  "current_update_version": "0.2.0-rc.18",
   "current_update_uploaded": true,
   "uploaded_verified_public": true,
-  "current_publication": "publishing/verification-0.2.0-rc.12.json",
-  "current_content_tree_sha256": "77be9716f70f54c60729aab1fb58309cef4eb3986fa577a32a8b054c23fc8779",
+  "current_publication": "publishing/verification-20261130.json",
+  "current_content_tree_sha256": "936a484e33670240008a11860616ed880717a1b0064ce6588f36dbeb4c92c352",
   "current_mod_versions": {
-    "SuQingFreshnessFridge": "0.2.0-rc.12"
+    "SuQingFreshnessFridge": "0.2.0-rc.18"
   },
-  "version": "0.2.0-rc.12",
+  "version": "0.2.0-rc.18",
   "title": "蘇清的返鲜冰箱 | SuQing's Freshness Fridge [B42.22.2 SP]",
   "mod_versions": {
-    "SuQingFreshnessFridge": "0.2.0-rc.12"
+    "SuQingFreshnessFridge": "0.2.0-rc.18"
   },
-  "content_tree_sha256": "77be9716f70f54c60729aab1fb58309cef4eb3986fa577a32a8b054c23fc8779",
-  "content_bytes": 3874456,
+  "content_tree_sha256": "936a484e33670240008a11860616ed880717a1b0064ce6588f36dbeb4c92c352",
+  "content_bytes": 3874552,
   "content_file_count": 52,
   "tags": [
     "Build 42",
-    "building",
     "Food",
     "Models",
     "QOL",
-    "WIP"
+    "WIP",
+    "building"
   ],
   "actual_workshop_children": [],
   "actual_preview_bytes": 602054,
   "previous_publication_summary": {
-    "current_update_version": "0.2.0-rc.3",
-    "visibility": "public",
-    "current_content_tree_sha256": "e3ca8c5b83f230375cd41cb87b521715e66e2135ec27b82a1307833d01d51772",
-    "verified_at_bjt": "2026-11-11T09:46:30.421421+08:00"
+    "version": "0.2.0-rc.15",
+    "content_tree_sha256": "3b21d5ca7a0659d54c79a59da67bde121e44c47c3a86373a9de8c1729886ace6",
+    "manifest": "1074856250915635530",
+    "record_commit": "c71eda7a3c3811dd5c894f6cb42a59c6960c0b8d",
+    "record_file": "publishing/workshop-item.json"
   },
-  "native_verification": "publishing/verification-0.2.0-rc.12.json",
-  "current_content_bytes": 3874456
+  "native_verification": "publishing/verification-20261130.json",
+  "current_content_bytes": 3874552,
+  "public_api_readback_verified": true,
+  "workshop_manifest": "170869660411855961",
+  "source_git_commit": "fea9f37f1100b0abd0ab1f0bb03121f8e2a1e352",
+  "workshop_updated_at_bjt": "2026-11-30T11:03:15+08:00"
 }

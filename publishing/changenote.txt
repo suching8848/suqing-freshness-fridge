@@ -1,0 +1,6 @@
+0.2.0-rc.18 · 2026-11-30
+支持 LiveWire 2.3.2 停电结算，与返鲜餐盒共用 Loot Tracker 2.0.1 封存锁。
+已完成离线核验，游戏内验收按各功能记录。
+
+Supports LiveWire 2.3.2 outage accounting and shares the Loot Tracker 2.0.1 seal guard with the freshness lunchbox.
+Checked offline. See the module guides for gameplay verification.

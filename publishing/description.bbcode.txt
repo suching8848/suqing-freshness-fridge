@@ -1,0 +1,36 @@
+[h1]蘇清的返鲜冰箱[/h1]
+在原生建造菜单建造冰箱，接通市电、发电机或受支持的 Live Wire 电网。把食品直接放入，右键选择「密封冰箱并开始返鲜」。密封期间无法存取，达到设定通电时间后统一返鲜并解锁。
+
+[h2]建造与设置[/h2]
+[list]
+[*]需要小金属板 4 块、电线 2 根，闹钟、电子表、怀表和经典指针腕表各 1 件。需螺丝刀和焊接面罩，焊枪消耗 1 次用量。
+[*]沙盒容量默认 200，范围 50–1000。冰箱独立批次时长默认 12 游戏小时，范围 0.25–24。
+[*]已加载且确认通电时才累计进度。断电、离区和离线暂停，之前确认的时间会保留。等待期间按冰箱追踪进度，在开始和完成时批量处理食品。
+[*]直接放入标准可腐坏食品。烧焦、受污染、受精或不支持的食物须先取出。变质食品由独立沙盒开关控制。停用或回退前先完成密封批次。
+[/list]
+
+[h2]适用范围[/h2]
+0.2.0-rc.18，B42.22.2 单人离线验证通过。可选适配 Live Wire 1.7.2 / 2.0.0–2.0.3 / 2.1.0–2.1.6 / 2.1.8 / 2.2.0–2.2.1 / 2.3.0–2.3.2、Viewpoint、返鲜餐盒及 Loot Tracker 1.8.5 / 1.8.6 / 2.0 / 2.0.1。游戏内库存、停复电、保存重进及帧率待验收。
+[b]Mod ID[/b] SuQingFreshnessFridge
+
+[hr]
+
+[h1]SuQing's Freshness Fridge[/h1]
+Build it from the native construction menu and connect mains power, a generator or a supported Live Wire grid. Place food directly inside and choose Seal Fridge and Start Restoration. The contents stay locked until the fridge reaches the configured powered time, then the food is restored together and the fridge unlocks.
+
+[h2]Construction and settings[/h2]
+[list]
+[*]Uses four small metal sheets, two electric wires, one alarm clock, one digital watch, one pocket watch and one classic wristwatch. Bring a screwdriver, welding mask and one torch use.
+[*]Sandbox capacity defaults to 200 and ranges from 50 to 1000. The fridge's separate batch duration defaults to 12 game hours, with a range of 0.25–24.
+[*]Progress accrues while the fridge is loaded and power is confirmed. Losing power, leaving the area and closing the game pause progress. The fridge tracks the timer during the wait and processes food together at the start and finish.
+[*]Load standard perishable food directly. Remove burnt food, tainted food, fertilized eggs and unsupported items. A separate sandbox setting controls rotten food. Finish active batches before disabling the mod or rolling back.
+[/list]
+
+[h2]Compatibility[/h2]
+Version 0.2.0-rc.18 passed offline B42.22.2 single-player validation. Optional integrations include Live Wire 1.7.2 / 2.0.0–2.0.3 / 2.1.0–2.1.6 / 2.1.8 / 2.2.0–2.2.1 / 2.3.0–2.3.2, Viewpoint, the Freshness Lunchbox and Loot Tracker 1.8.5 / 1.8.6 / 2.0 / 2.0.1. In-game inventory, power changes, save and reload, and frame rate remain for acceptance testing.
+[b]Mod ID[/b] SuQingFreshnessFridge
+
+本轮兼容背包 EX 的容量与转移包装。 / Recognizes the matching Backpack EX capacity and transfer wrappers.
+
+支持 LiveWire 2.3.2 停电结算，与返鲜餐盒共用 Loot Tracker 2.0.1 封存锁。
+Supports LiveWire 2.3.2 outage accounting and shares the Loot Tracker 2.0.1 seal guard with the freshness lunchbox.
