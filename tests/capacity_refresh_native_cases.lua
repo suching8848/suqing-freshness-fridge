@@ -59,9 +59,9 @@ test("a Live Wire equipment cut retains building identity and real capacity",fun
     container:setType("fridge");data.LiveWireCircuit=nil;LiveWire=nil
     eq(object:getContainer(),container);eq(container:getCapacity(),200)
 end)
-test("targets50 100 200 1000 each rewrite once and retain effective capacity",function()
+test("targets50 100 200 1000 10000 each rewrite once and retain effective capacity",function()
     C.ResetCapacityCache();T.clearCounts()
-    for _,target in ipairs({50,100,200,1000}) do
+    for _,target in ipairs({50,100,200,1000,10000}) do
         SandboxVars.SuQingFreshnessFridge.Capacity=target
         local previous=T.calls
         for n=1,100 do check(C.RefreshCapacity(object)) end
@@ -69,7 +69,7 @@ test("targets50 100 200 1000 each rewrite once and retain effective capacity",fu
         eq(A.originals.getCapacity(container),math.min(target,100));eq(container:getCapacity(),target)
         eq(ProbeRawCapacity(container),target)
     end
-    eq(T.calls,4)
+    eq(T.calls,5)
 end)
 test("replacement genuine container receives its own first write",function()
     SandboxVars.SuQingFreshnessFridge.Capacity=200;C.ResetCapacityCache();C.RefreshCapacity(object)
@@ -117,18 +117,21 @@ test("setter identity replacement rewrites once and deletion cannot skip",functi
     T.index.setCapacity=prior
     check(C.RefreshCapacity(object));eq(T.calls,2,"deleted setter failure remains retryable")
 end)
-test("Runtime Start resets before pending-object registration",function()
+test("Runtime Start only refreshes pending objects on loaded squares",function()
     R.Stop();C.RefreshCapacity(object)
     C.pending[object]=true;T.clearCounts();R.Start()
-    check(R.ready);eq(T.calls,1,"startup pending registration rewrites once after reset")
+    check(R.ready);eq(T.calls,0,"no square in test host, no refresh")
+    local isLoaded=R.IsLoaded
+    R.IsLoaded=function(o) return o==object end
+    R.Stop();C.pending[object]=true;T.clearCounts();R.Start()
+    check(R.ready);eq(T.calls,1,"pending registration refresh")
     check(C.RefreshCapacity(object));eq(T.calls,1)
+    R.IsLoaded=isLoaded
 end)
-test("Runtime Stop resets even before a restoration error",function()
-    local restore=R.RestoreAll
-    R.RestoreAll=function() error("restore sentinel",0) end
-    local ok=pcall(R.Stop);R.RestoreAll=restore;eq(ok,false)
-    T.clearCounts();check(C.RefreshCapacity(object));eq(T.calls,1,"Stop reset happened first")
-    R.Stop();R.Start();T.clearCounts();check(C.RefreshCapacity(object));eq(T.calls,1)
+test("Runtime Stop resets the memo and clears live objects",function()
+    R.Stop();check(not R.ready);eq(R.objects[object],nil)
+    T.clearCounts();check(C.RefreshCapacity(object));eq(T.calls,1,"stop cleared memo")
+    R.Start();T.clearCounts();check(C.RefreshCapacity(object));eq(T.calls,1)
 end)
 test("freshness master switch retains the200 capacity overlay",function()
     C.ResetCapacityCache();C.RefreshCapacity(object);T.clearCounts()

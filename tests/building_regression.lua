@@ -56,9 +56,9 @@ check(original.md==md and md.SuQingFreshnessFridge.on==false,"full state retaine
 check(original.containers[1].capacity==200,"default capacity")
 check(original.containers[1].parent==original,"parent consistent")
 check(original.containers[1].explored and original.explored,"no generated loot")
-for _,capacity in ipairs({50,201.9,1000,5000,-2}) do
+for _,capacity in ipairs({50,201.9,1000,5000,10000,10001,-2}) do
     C.capacity=capacity;B.EnsureObject(original)
-    check(original.containers[1].capacity==math.floor(math.max(50,math.min(1000,capacity))),"capacity clamped "..capacity)
+    check(original.containers[1].capacity==math.floor(math.max(50,math.min(10000,capacity))),"capacity clamped "..capacity)
 end
 C.capacity=0/0;B.EnsureObject(original)
 check(original.containers[1].capacity==200,"NaN capacity falls back")

@@ -1,7 +1,7 @@
 {
   "IGUI_CraftingCategories_SuQingFreshnessFridge": "蘇清的返鲜冰箱",
   "IGUI_SuQingFreshnessFridge_Name": "蘇清的返鲜冰箱",
-  "IGUI_SuQingFreshnessFridge_BuildDescription": "右鍵密封後開始返鮮，累計通電達到設定時長後開封。僅支援直接存放的食品。容量可在沙盒中設為 50–1000，預設 200。",
+  "IGUI_SuQingFreshnessFridge_BuildDescription": "右鍵密封後開始返鮮，累計通電達到設定時長後開封。僅支援直接存放的食品。基礎容量可設為 50–10000，預設 200。",
   "IGUI_Moveables_SuQing_FreshnessFridge": "蘇清的返鲜冰箱",
   "IGUI_SuQingFreshnessFridge_TurnOn": "开启返鲜",
   "IGUI_SuQingFreshnessFridge_TurnOff": "关闭返鲜",

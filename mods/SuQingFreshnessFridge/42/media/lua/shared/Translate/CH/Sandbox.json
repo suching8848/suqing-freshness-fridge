@@ -3,7 +3,7 @@
   "Sandbox_SuQingFreshnessFridge_Enabled": "启用返鲜",
   "Sandbox_SuQingFreshnessFridge_Enabled_tooltip": "關閉後無法開啟新批次，現有批次會繼續累計供電。",
   "Sandbox_SuQingFreshnessFridge_Capacity": "冰箱容量",
-  "Sandbox_SuQingFreshnessFridge_Capacity_tooltip": "范围50–1000，默认200。对新建及已加载的返鲜冰箱生效；调小容量不会删除现有物品，超容时按原版限制继续放入。",
+  "Sandbox_SuQingFreshnessFridge_Capacity_tooltip": "基礎容量為 50–10000，預設 200。適用於新建及已載入的返鮮冰箱。調低容量會保留現有物品，超量時暫停放入。",
   "Sandbox_SuQingFreshnessFridge_AllowRotten": "允许恢复腐坏食物",
   "Sandbox_SuQingFreshnessFridge_AllowRotten_tooltip": "允许渐进恢复仍然存在的腐坏食物。不会修复烧焦、毒素、污染、生熟或吃剩份量；受精蛋及无标准保鲜期的食品不处理。",
   "Sandbox_SuQingFreshnessFridge_BatchHours": "批次返鮮時間（遊戲小時）",

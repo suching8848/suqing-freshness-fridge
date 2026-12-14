@@ -13,11 +13,11 @@
   "upload_acknowledged": true,
   "native_readback_verified": true,
   "gameplay_acceptance_changed": false,
-  "recorded_at_bjt": "2026-11-30T11:03:32+08:00",
+  "recorded_at_bjt": "2026-12-15 00:07:11",
   "identity_policy": "Reuse this item for later updates; never create another item merely because a new local candidate is prepared.",
   "uploaded": true,
   "uploaded_verified_private": false,
-  "verified_at_bjt": "2026-11-30T11:03:32+08:00",
+  "verified_at_bjt": "2026-12-15 00:07:11",
   "verification_scope": "Uncached SteamUGC readback, public API and SHA-256 for every independently downloaded SteamCMD file.",
   "preparation_record_policy": "Current mutable item identity/status. Historical release snapshots remain unchanged. current_update_uploaded distinguishes the newly prepared update.",
   "previous_verified_upload": {
@@ -28,21 +28,21 @@
     "verification_scope": "Native uploaded title, description, metadata, content bytes, tags, preview, dependencies and visibility2 read back. Gameplay acceptance unchanged."
   },
   "live_visibility_verified_at_bjt": "2026-11-30T11:03:32+08:00",
-  "current_update_version": "0.2.0-rc.18",
+  "current_update_version": "0.2.0-rc.21",
   "current_update_uploaded": true,
   "uploaded_verified_public": true,
-  "current_publication": "publishing/verification-20261130.json",
-  "current_content_tree_sha256": "936a484e33670240008a11860616ed880717a1b0064ce6588f36dbeb4c92c352",
+  "current_publication": "publishing/verification-20261215.json",
+  "current_content_tree_sha256": "04f2b9e3754936a3122a18081190773f834a466aee0d0d58fa4e92b2e091afd8",
   "current_mod_versions": {
-    "SuQingFreshnessFridge": "0.2.0-rc.18"
+    "SuQingFreshnessFridge": "0.2.0-rc.21"
   },
-  "version": "0.2.0-rc.18",
+  "version": "0.2.0-rc.21",
   "title": "蘇清的返鲜冰箱 | SuQing's Freshness Fridge [B42.22.2 SP]",
   "mod_versions": {
-    "SuQingFreshnessFridge": "0.2.0-rc.18"
+    "SuQingFreshnessFridge": "0.2.0-rc.21"
   },
-  "content_tree_sha256": "936a484e33670240008a11860616ed880717a1b0064ce6588f36dbeb4c92c352",
-  "content_bytes": 3874552,
+  "content_tree_sha256": "04f2b9e3754936a3122a18081190773f834a466aee0d0d58fa4e92b2e091afd8",
+  "content_bytes": 3876052,
   "content_file_count": 52,
   "tags": [
     "Build 42",
@@ -61,10 +61,9 @@
     "record_commit": "c71eda7a3c3811dd5c894f6cb42a59c6960c0b8d",
     "record_file": "publishing/workshop-item.json"
   },
-  "native_verification": "publishing/verification-20261130.json",
-  "current_content_bytes": 3874552,
+  "native_verification": "publishing/verification-20261215.json",
+  "current_content_bytes": 3876052,
   "public_api_readback_verified": true,
-  "workshop_manifest": "170869660411855961",
-  "source_git_commit": "fea9f37f1100b0abd0ab1f0bb03121f8e2a1e352",
-  "workshop_updated_at_bjt": "2026-11-30T11:03:15+08:00"
+  "workshop_manifest": "3565042484492138900",
+  "workshop_updated_at_bjt": "2026-12-15 00:06:44"
 }

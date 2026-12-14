@@ -14,6 +14,12 @@ R.pendingLoads={}
 R.squares={}
 R.retry={}
 R.stats={completed=0,errors=0}
+local capacityTicks,lastCapacity=0,nil
+local function capacitySetting()
+    local settings=SandboxVars and SandboxVars.SuQingFreshnessFridge
+    local value=settings and settings.Capacity
+    return C.Finite(value) and value or nil
+end
 
 local function now() return getGameTime():getWorldAgeHours() end
 local function paused() return type(isGamePaused)=="function" and isGamePaused() end
@@ -71,9 +77,9 @@ function R.Register(object)
     local container=C.Container(object)
     if not container or not C.State(object) or not R.IsLoaded(object) then return false end
     C.pending[object]=nil
+    C.RefreshCapacity(object)
     if R.objects[object] then return true end
     R.objects[object]=true
-    C.RefreshCapacity(object)
     if B.IsSealed(object) then
         R.batches[object]=true
     else
@@ -134,8 +140,13 @@ function R.PreTick()
     if not R.ready then return end
     for square in pairs(R.squares) do R.ScanSquare(square);R.squares[square]=nil end
     for object in pairs(C.pending) do R.Register(object) end
-    for object in pairs(R.objects) do
-        if R.IsLoaded(object) then C.RefreshCapacity(object) else remove(object) end
+    capacityTicks=capacityTicks+1
+    local capacity=capacitySetting()
+    if capacity~=lastCapacity or capacityTicks>=120 then
+        lastCapacity,capacityTicks=capacity,0
+        for object in pairs(R.objects) do
+            if R.IsLoaded(object) then C.RefreshCapacity(object) else remove(object) end
+        end
     end
     observeBatches(now(),not paused())
 end
@@ -340,6 +351,7 @@ function R.Start()
         return
     end
     R.InstallLiveWire()
+    capacityTicks,lastCapacity=0,capacitySetting()
     R.ready=true;R.operational=false;R.startupTicks=0
     C.ResetCapacityCache()
     for square in pairs(R.squares) do R.ScanSquare(square);R.squares[square]=nil end
@@ -357,6 +369,7 @@ function R.Save()
 end
 
 function R.Stop()
+    capacityTicks,lastCapacity=0,nil
     C.ResetCapacityCache()
     R.ready=false;R.operational=false;R.startupTicks=0
     R.objects={};R.batches={};R.observed={};R.pendingLoads={};R.squares={};R.retry={}

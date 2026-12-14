@@ -2,6 +2,13 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## 0.2.0-rc.21 · 2026-12-14
+
+The single-player freshness fridge now accepts a base capacity of 50–10000 in B42.21 through B42.23.0. The default remains 200. Existing saves keep their values. Lowering capacity preserves all items and blocks additions while over capacity. In-game testing and performance with large item counts are pending.
+
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3834692923) · [SHA-256](publishing/verification-20261215.json)
+
+
 ## 0.2.0-rc.18 · 2026-11-30
 
 Public release 0.2.0-rc.18. All 52 downloaded files matched the release package. [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3834692923) · [Verification](publishing/verification-20261130.json)
@@ -49,7 +56,7 @@ During sealing, the batch temporarily applies the native nonperishable threshold
 | Setting | Default and range | Effect |
 | --- | --- | --- |
 | `Enabled` | On | Allows new batches. Already sealed batches can still finish with power. |
-| `Capacity` | 200, integer range 50–1000 | Base capacity for new and loaded fridges. Reducing capacity retains existing contents and applies normal limits to further insertion. |
+| `Capacity` | 200, integer range 50–10000 | Base capacity for new and loaded fridges. Reducing capacity retains existing contents and applies normal limits to further insertion. |
 | `BatchHours` | 12, range 0.25–24 game hours | Observed powered time required per batch. 0.25 hours is 15 game minutes. The batch records the duration when it starts. |
 | `AllowRotten` | On | Allows rotten food that still exists to enter a new batch. |
 

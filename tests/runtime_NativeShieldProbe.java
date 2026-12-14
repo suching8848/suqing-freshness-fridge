@@ -41,7 +41,11 @@ public class runtime_NativeShieldProbe {
         fs.getMethod("init").invoke(fs.getField("instance").get(null));
         for (String name : new String[] {"RandStandard", "RandLua"}) {
             Class<?> random = Class.forName("zombie.core.random." + name);
-            random.getMethod("init").invoke(random.getField("INSTANCE").get(null));
+            Object rng = random.getField("INSTANCE").get(null);
+            try { random.getMethod("init").invoke(rng); }
+            catch (NoSuchMethodException constructorInitialized) {
+                check(field(random, "rand").get(rng) != null, "constructor seeded " + name);
+            }
         }
         Class.forName("zombie.Lua.LuaManager").getMethod("init").invoke(null);
         Class<?> timeClass = Class.forName("zombie.GameTime");
@@ -107,7 +111,7 @@ public class runtime_NativeShieldProbe {
             check(entry.getValue().equals(field(foodClass, entry.getKey()).get(food)), "unrelated food field preserved: " + entry.getKey());
         }
         check(((Float) foodClass.getMethod("getAge").invoke(food)).floatValue() == 15.0f, "logical native food age restored exactly");
-        for (int capacity : new int[] {50, 200, 1000}) {
+        for (int capacity : new int[] {50, 200, 1000, 10000}) {
             containerClass.getMethod("setCapacity", int.class).invoke(container, capacity);
             check(((Integer) field(containerClass, "capacity").get(container)).intValue() == capacity,
                     "native ItemContainer raw capacity field stores: " + capacity);

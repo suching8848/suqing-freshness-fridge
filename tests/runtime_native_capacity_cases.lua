@@ -27,7 +27,7 @@ check(container:isFull(nil),"lowering below existing contents blocks new additio
 check(container:getItems():size()==101,"lowering capacity does not delete existing contents")
 check(not container:hasRoomFor(ProbeIncoming),"lowered full container rejects a new item")
 SandboxVars.SuQingFreshnessFridge.Capacity=1000
-check(container:getCapacity()==1000,"upper sandbox capacity applies")
+check(container:getCapacity()==1000,"prior 1000 setting remains valid")
 check(container:getFreeCapacity(nil)==899,"upper capacity uses actual native contents")
 check(container:hasRoomFor(nil,899),"numeric exact boundary at1000 accepted")
 check(not container:hasRoomFor(nil,900),"above1000 rejected")
@@ -61,4 +61,29 @@ check(math.abs(container:getFreeCapacity(nil)-0.0099945068359375)<0.00000001,"fr
 first:setActualWeight(originalWeight)
 check(container:getCapacityWeight()==106,"boundary test restores original native contents weight")
 
-return "NATIVE_CAPACITY_BRIDGE cases=6 assertions="..assertions.." failures=0; real ItemContainer/contents/AddItem PASS; queue shell simulated"
+local cfg=SandboxVars.SuQingFreshnessFridge
+cfg.Capacity=nil
+check(C.Config().capacity==200,"missing capacity keeps default")
+cfg.Capacity=49
+check(C.Config().capacity==50,"minimum preserved")
+cfg.Capacity=9999.8
+check(C.Config().capacity==9999,"integer truncation")
+cfg.Capacity=10001
+check(C.Config().capacity==10000,"too large is clamped")
+cfg.Capacity=10000
+check(C.RefreshCapacity(ProbeObject,true),"forced refresh")
+check(container:getCapacity()==10000 and container:getMaxWeight()==10000,"base capacity and UI")
+check(container:getFreeCapacity(nil)==9894,"native free capacity")
+check(container:hasRoomFor(nil,9894),"fits exactly")
+check(not container:hasRoomFor(nil,9894.01),"excess rejected")
+check(A.AdjustedCapacity(10000,{hasTrait=function(self,t) return t==CharacterTrait.ORGANIZED end})==13000,"organized")
+check(A.AdjustedCapacity(10000,{hasTrait=function(self,t) return t==CharacterTrait.DISORGANIZED end})==7000,"disorganized")
+first:setActualWeight(9895)
+check(container:getCapacityWeight()==10000 and container:isFull(nil),"full at 10000")
+check(container:getFreeCapacity(nil)==0 and not container:hasRoomFor(nil,0.01),"reject overfill")
+cfg.Capacity=200
+check(C.RefreshCapacity(ProbeObject,true) and container:getItems():size()==102 and container:isFull(nil),"reduce without deleting")
+check(ProbeOtherFridge:getCapacity()==100,"unrelated fridge stays native")
+first:setActualWeight(originalWeight)
+check(container:getCapacityWeight()==106,"contents restored")
+return "NATIVE_CAPACITY_BRIDGE cases=10 assertions="..assertions.." failures=0; real ItemContainer/contents/AddItem PASS; queue shell simulated"

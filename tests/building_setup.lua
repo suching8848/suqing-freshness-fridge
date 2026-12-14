@@ -48,6 +48,6 @@ SuQingFreshnessFridge.RefreshCapacity=function(object)
     if not container then return false end
     local value=tonumber(SuQingFreshnessFridge.Config().capacity)
     if not value or value~=value or value<=-math.huge or value>=math.huge then value=200 end
-    container:setCapacity(math.floor(math.max(50,math.min(1000,value))))
+    container:setCapacity(math.floor(math.max(50,math.min(10000,value))))
     return true
 end

@@ -1,6 +1,7 @@
 SuQing's Freshness Fridge / 蘇清的返鲜冰箱
-Runtime resources for B42.21 and B42.22 are in the 42 directory.
-This common directory intentionally contains no overrides.
+0.2.0-rc.21
+返鲜冰箱的基础容量范围改为 50–10000，默认仍为 200。原存档沿用原值。调低上限后，已有物品会保留，超容时无法继续放入。适用 B42.21 至 B42.23.0 单人模式。实际进档和大量物品的性能待验证。
+The single-player freshness fridge now accepts a base capacity of 50–10000 in B42.21 through B42.23.0. The default remains 200. Existing saves keep their values. Lowering capacity preserves all items and blocks additions while over capacity. In-game testing and performance with large item counts are pending.
 
 0.2.0-rc.10 — 2026-11-16
 

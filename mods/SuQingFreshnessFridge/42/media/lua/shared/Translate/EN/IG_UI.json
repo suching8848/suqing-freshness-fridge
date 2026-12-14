@@ -1,7 +1,7 @@
 {
   "IGUI_CraftingCategories_SuQingFreshnessFridge": "SuQing's Freshness Fridge",
   "IGUI_SuQingFreshnessFridge_Name": "SuQing's Freshness Fridge",
-  "IGUI_SuQingFreshnessFridge_BuildDescription": "Right-click to seal the fridge and start restoration. It opens after the configured powered time. Directly stored food only. Sandbox capacity: 50–1000, default 200.",
+  "IGUI_SuQingFreshnessFridge_BuildDescription": "Right-click to seal the fridge. It opens after the configured time on power. Only food stored directly inside is restored. Set base capacity from 50 to 10000. The default is 200.",
   "IGUI_Moveables_SuQing_FreshnessFridge": "SuQing's Freshness Fridge",
   "IGUI_SuQingFreshnessFridge_TurnOn": "Enable freshness restoration",
   "IGUI_SuQingFreshnessFridge_TurnOff": "Disable freshness restoration",

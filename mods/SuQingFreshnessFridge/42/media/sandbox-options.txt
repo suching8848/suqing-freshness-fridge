@@ -10,7 +10,7 @@ option SuQingFreshnessFridge.Capacity
 {
     type = integer,
     min = 50,
-    max = 1000,
+    max = 10000,
     default = 200,
     page = SuQingFreshnessFridge,
     translation = SuQingFreshnessFridge_Capacity,

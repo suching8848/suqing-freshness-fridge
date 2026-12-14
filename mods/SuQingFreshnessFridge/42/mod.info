@@ -1,9 +1,9 @@
 name=SuQing's Freshness Fridge
 id=SuQingFreshnessFridge
 author=SuQing
-modversion=0.2.0-rc.18
+modversion=0.2.0-rc.21
 versionMin=42.21
-versionMax=42.22
+versionMax=42.23.0
 icon=icon.png
 poster=poster.png
 pack=SuQingFreshnessFridge_tiles
